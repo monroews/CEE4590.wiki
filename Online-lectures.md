@@ -1,0 +1,17 @@
+|Topic| Lectures |
+1. Water Quality Considerations
+a. EPA Primary & Secondary MCL; State Primacy Enforcement (Chapter 1 – 4 )
+b. Unregulated Water Quality Issues (Chapter 1 – 4)
+c. Emerging Contaminants (Chapter 4, 20)
+2. Water Treatment Process Design Procedure (Chapter 23)
+3. Conventional Water Treatment Processes (focus on particles and pathogens)
+a. Screening, Coagulation, Flocculation (Chapter 9)
+b. Sedimentation (Chapter 10)
+c. Granular Filtration (chapter 11)
+d. Membrane Filtration (Chapter 12)
+e. Disinfection (Chapter 13)
+3. Advanced Treatment Technologies (focus on dissolved species)
+a. Granular Activated Carbon (Chapter 15)
+b. Ion Exchange Resins (Chapter 16)
+c. High Pressure Membranes (Chapter 17)
+d. Advanced Oxidation Process (Chapter 18)
