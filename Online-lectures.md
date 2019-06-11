@@ -1,4 +1,23 @@
-|Topic| Lectures |
+| Topic | Video | Textbook |
+|---|---|---|
+|[Introduction to Water](https://github.com/monroews/CEE4590/raw/master/Lectures/00_Water_Intro.pdf)|||
+|[Contaminants](https://github.com/monroews/CEE4590/raw/master/Lectures/01_Contaminants.pdf)|||
+|[Select Unit Operations](https://github.com/monroews/CEE4590/raw/master/Lectures/02_Select_Unit_Ops.pdf)|||
+|[Intake to Coagulation](https://github.com/monroews/CEE4590/raw/master/Lectures/03_Intake_to_Coagulation.pdf)|||
+|[Flocculation](https://github.com/monroews/CEE4590/raw/master/Lectures/04_Floc.pdf)|||
+|[Sedimentation](https://github.com/monroews/CEE4590/raw/master/Lectures/05_Sed.pdf)|||
+|[Dissolved Air Flotation](https://github.com/monroews/CEE4590/raw/master/Lectures/06_DAF.pdf)|||
+|[Sand Filtration](https://github.com/monroews/CEE4590/raw/master/Lectures/07_Filter.pdf)|||
+|[Membranes](https://github.com/monroews/CEE4590/raw/master/Lectures/08_Membranes.pdf)|||
+|[Desalination](https://github.com/monroews/CEE4590/raw/master/Lectures/09_Desalination.pdf)|
+|[Zero liquid discharge](https://github.com/monroews/CEE4590/raw/master/Lectures/10_Zero_Liquid_Discharge.pdf)|
+|[Residuals](https://github.com/monroews/CEE4590/raw/master/Lectures/11_Residuals.pdf)|
+|[Disinfection](https://github.com/monroews/CEE4590/raw/master/Lectures/12_Disinfection.pdf)|
+|[Advanced Oxidation Processes](https://github.com/monroews/CEE4590/raw/master/Lectures/13_AOP.pdf)|
+|[Activated Carbon and Ion Exchange](https://github.com/monroews/CEE4590/raw/master/Lectures/14_GAC_IXR.pdf)|
+|[Review](https://github.com/monroews/CEE4590/raw/master/Lectures/15_Review.pdf)|
+|[Career Opportunities](https://github.com/monroews/CEE4590/raw/master/Lectures/26_Career_Options.pdf)|
+
 1. Water Quality Considerations
    * EPA Primary & Secondary MCL; State Primacy Enforcement (Chapter 1 – 4 )
    * Unregulated Water Quality Issues (Chapter 1 – 4)
