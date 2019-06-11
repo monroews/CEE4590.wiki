@@ -6,7 +6,7 @@
 * [[Team Expectations]]
 
 ## [[Syllabus]]
-* [[Design Challenge]]
+* [[Design Challenges]]
 * [[Capstone Design Project]]
    * [[Designing a treatment train]]
 * [[Prelims]]
