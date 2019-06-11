@@ -1,0 +1,7 @@
+There will be two take home prelims. All prelims are open notes, open internet, and in Atom Notebook format.
+
+See the [[Syllabus]] to find out when the exams will be given.
+
+# Prelim 1 Study Guide
+
+# Prelim 2 Study Guide
