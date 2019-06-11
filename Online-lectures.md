@@ -2,7 +2,7 @@
 |---|---|---|
 |[Introduction to Water](https://github.com/monroews/CEE4590/raw/master/Lectures/00_Water_Intro.pdf)|[lec 1](https://cornell.mediasite.com/Mediasite/Play/93dac5abd79d41829b71a94ec044e43d1d)||
 |[Contaminants](https://github.com/monroews/CEE4590/raw/master/Lectures/01_Contaminants.pdf)|||
-|[Select Unit Operations](https://github.com/monroews/CEE4590/raw/master/Lectures/02_Select_Unit_Ops.pdf)|[lec 1]()||
+|[Select Unit Operations](https://github.com/monroews/CEE4590/raw/master/Lectures/02_Select_Unit_Ops.pdf)|[lec 1](https://github.com/monroews/CEE4590/raw/master/Lectures/02_Select_Unit_Ops.mp4)||
 |[Intake to Coagulation](https://github.com/monroews/CEE4590/raw/master/Lectures/03_Intake_to_Coagulation.pdf)|||
 |[Flocculation](https://github.com/monroews/CEE4590/raw/master/Lectures/04_Floc.pdf)|||
 |[Sedimentation](https://github.com/monroews/CEE4590/raw/master/Lectures/05_Sed.pdf)|||
