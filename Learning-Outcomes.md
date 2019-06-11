@@ -9,3 +9,4 @@
 9. Communicate for Project Success Use formal and informal communications with team, advisor, and clients to document and facilitate progress and to enhance impact of design products. 
 10. Pursue Needed Professional Development Assess and pursue personal professional growth in concert with project requirements and personal career goals
 
+[Draft outcomes from this source](https://www.researchgate.net/publication/239922743_How_Universal_are_Capstone_Design_Course_Outcomes)
