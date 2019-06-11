@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Syllabus]]
 * [[Capstone Design Project]]
-* [[Design Challenge]]
   * [[Designing a treatment train]]
+* [[Design Challenge]]
 * [[Grading]]
 * [[Online lectures]]
