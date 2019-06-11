@@ -1,7 +1,7 @@
 # Team Expectations Assignment
 ## TEAM POLICIES AND EXPECTATIONS
 
-Your team will have a number of responsibilities as it completes [[Design Challenges]] and the [[Design Project]].
+Your team will have a number of responsibilities as it completes [[Design Challenges]] and the [[Capstone Design Project]].
 
 * Agree on a common meeting time and what each member should have done before the meeting (readings, taking the first cut at some or all of the assigned work, etc.)
 * Do the required individual preparation.
