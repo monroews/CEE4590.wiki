@@ -1,7 +1,6 @@
-[[Home]]
-[[Syllabus]]
-
-[[Capstone Design Project]]
-[[Design Challenge]]
-[[Grading]]
-[[Online lectures]]
+1. [[Home]]
+1. [[Syllabus]]
+1. [[Capstone Design Project]]
+1. [[Design Challenge]]
+1. [[Grading]]
+1. [[Online lectures]]
