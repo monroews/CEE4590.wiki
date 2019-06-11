@@ -1,3 +1,7 @@
+This is a DRAFT!!!! NEEDS EDITS
+The deliverables will include:  Written Proposal, Preliminary Design, Draft report and presentation, Final Report and Presentation. Project deliverables will be reviewed and evaluated by instructor and if possible by the industry liaison.
+Each preliminary deliverable of the project will be reviewed and extensive feedback will be provided. The preliminary and draft deliverables will not be assigned a grade. The Design Project grade will be based on response to the reviews from the preliminary steps and report and presentation guidelines.
+
 Students will provide a detail process design of conventional and/or emerging drinking water treatment trains based on a given water quality matrix and treatment objectives. Information and design requirements of the project will be given to the students at the beginning of the course. Considerations for each design component of the project, including relevant quality regulations and requirements, will be covered in the homework assignments as the course progresses. Each team will provide an oral presentation of the design update during the midpoint of the course as well as a final design presentation at the end of the course. 
 	
 ## Proposal
@@ -9,3 +13,5 @@ Write in paragraph format so that your work is easy to understand. The report mu
 
 ## Final Presentation
 Each team will present the results of their design project to the entire class and to the industry partner. All members of each team should contribute to the oral presentation. Tell the story of what you designed/created/invented for your capstone project. Consider including paths that you explored and then abandoned and explain how you decided to abandon those paths. If possible, use pictures to explain how your understanding of the problem evolved. Highlight what you learned! Include a description of your project goal and a brief context of why your project is important, a description of your design steps showing major equations or constraints and how they were used to obtain a design, significant findings from your design development, sketches and/or Onshape drawings of your system showing important dimensions and components, lessons learned from your project and your recommendations for further development.
+
+ 
