@@ -1,7 +1,7 @@
 ## [[Home]]
-* [MWH Textbook](https://viewer.books24x7.com/toc.aspx?bookid=46187&resumebookmarkid=117c9faa-958c-e911-a7ed-0050569562bd)
 * [[Instructor]]
 * [[TAs]]
+* [MWH Textbook](https://viewer.books24x7.com/toc.aspx?bookid=46187&resumebookmarkid=117c9faa-958c-e911-a7ed-0050569562bd)
 * [[Team Expectations]]
 * [[Grading]]
 
