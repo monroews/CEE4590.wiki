@@ -15,4 +15,3 @@
 ## [[Resources]]
 * [[Online lectures]]
 * [AguaClara Textbook](https://aguaclara.github.io/Textbook/)
-* [Atom Tutorials](https://aguaclara.github.io/aguaclara_tutorial/index.html)
