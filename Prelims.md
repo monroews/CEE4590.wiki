@@ -1,4 +1,4 @@
-There will be two take home prelims. All prelims are open notes, open internet, and in Atom Notebook format.
+There will be two take home prelims. All prelims are open notes, open internet, and in Colab Notebook format.
 
 See the [[Syllabus]] to find out when the exams will be given.
 
