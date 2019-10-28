@@ -1,6 +1,6 @@
-Welcome to the CEE4590 wiki!
+Welcome to CEE4590: Water Treatment Capstone!
 
-Course considers municipal water treatment methods also applicable to remediation of groundwater and other water sources, as well as municipal and industrial wastewater treatment. Student teams create a design for a drinking water treatment facility that solves a problem and meets the regulatory requirements for a client. The capstone design projects are provided by Cornell alumni and may include upgrades or new facilities.  
+This course considers municipal water treatment methods also applicable to remediation of groundwater and other water sources, as well as municipal and industrial wastewater treatment. Student teams create a design for a drinking water treatment facility that solves a problem and meets the regulatory requirements for a client. The capstone design projects are provided by Cornell alumni and may include upgrades or new facilities.  
 
 Class meeting times are TR 11:40 to 12:55.
 
