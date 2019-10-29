@@ -1,6 +1,7 @@
 # Background
 
-* [Los Angeles Aqueduct](https://en.wikipedia.org/wiki/Los_Angeles_Aqueduct)
+* [Los Angeles Aqueduct: wikipedia](https://en.wikipedia.org/wiki/Los_Angeles_Aqueduct)
+* [LADWP](https://www.ladwp.com/ladwp/faces/ladwp/aboutus/a-water/a-w-factandfigures?_adf.ctrl-state=t9gnp6n4a_4)
 * Why is [arsenic in this surface water](https://github.com/monroews/CEE4590/raw/master/LADWP/LA_Water_and_Arsenic.pdf)?
 
 
