@@ -9,6 +9,7 @@
 * [[Design Challenges]]
 * [[Capstone Design Project]]
    * [[Designing a treatment train]]
+   * [[LA WTP]]
 * [[Prelims]]
 * [[Learning Outcomes]]
 
