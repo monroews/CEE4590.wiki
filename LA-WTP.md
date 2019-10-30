@@ -8,3 +8,31 @@
 # Project Introduction
 * [Project location](https://www.google.com/maps/place/Fairmont+Reservoir/@34.7153466,-118.435352,492m/data=!3m1!1e3!4m5!3m4!1s0x80c26e8699a09fbb:0x447a1a4b1c1dd4e4!8m2!3d34.7080299!4d-118.4323743)
 * [Fairmont Sedimentation Plant Scope of Work](https://github.com/monroews/CEE4590/raw/master/LADWP/Fairmont%20Sedimentation%20Plant%20Scope%20of%20Work%20_FINAL%2006-01-17.pdf)
+
+# Design decisions and constraints
+* Will the plant be covered to protect from wind, dust, and sun. Wind will cause [seiche](https://en.wikipedia.org/wiki/Seiche) that will in turn cause excessive vertical velocities that propagate through the plate settlers
+* The roof could be covered with solar panels to make this facility a net energy producer and to improve particle removal efficiency.
+* Coagulant nanoparticles that aren't removed by this facility will be carrying arsenic and those particles will be captured by the downstream filtration plant. Will disposal of the filtration plant waste be compromised if there is still significant incoming arsenic that is adsorbed to coagulant nanoparticles?
+* What is the tradeoff between improved particle capture by the sedimentors and the amount of backwash water wasted at the filtration plant? Is the backwash water reclaimed?
+* Which constraints determine the optimal particle removal efficiency of the floc/sed system?
+
+## Flocculator
+* Full comparison of mechanical vs hydraulic that includes an analysis of the uniformity of the velocity gradient. The higher efficiency of hydraulic flocculators would allow use of a smaller volume. 
+* The huge range in flows must be accommodated!
+
+## Sedimentor
+* diurnal temperature variations will cause poor plate settler performance
+ 
+
+### Flow inlet and outlet
+* The flow kinetic energy above and below the plate settlers must be low compared with the head loss through the plate settlers
+
+### Floc Blanket
+* Improves flow distribution into the plate settlers 
+* Increases the size of the flocs entering the plate settlers
+* Eliminates the mechanized sludge removal system
+* Likely requires a larger sedimentor because of the optimal upflow velocity for floc blankets (close to 1 mm/s)
+
+### Plate Settler
+* The ability of plate settlers to capture flocs is apparently far from the theoretical value that would be estimated based on the capture velocity. We should see if we can find research to learn how far from theoretical the performance is.
+* Is there any method to compare plate settler designs to see how close they are to theoretical performance? It should be possible to do this with a particle counter.
