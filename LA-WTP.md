@@ -15,6 +15,11 @@
 * What is the tradeoff between improved particle capture by the sedimentors and the amount of backwash water wasted at the filtration plant? Is the backwash water reclaimed?
 * Which constraints determine the optimal particle removal efficiency of the floc/sed system?
 
+## Flow distribution
+The size of the facility will require multiple stages of splitting the flow to smaller and smaller scales until it finally flows through a single plate settler. 
+* There are three flows that must be either split or combined (flocculated water, settled water, and sludge). Will those flow passages be in pipes or channels, stacked on top of each other, or crossing each other? Optimizing the design of these flows to make them as simple as possible will be very important.
+* Could horizontal flow hydraulic flocculators be used as one of the flow passages to transport the water from a central dosing facility to sedimentors? 
+
 ## Flocculator
 * Full comparison of mechanical vs hydraulic that includes an analysis of the uniformity of the velocity gradient. The higher efficiency of horizontal flow hydraulic flocculators would allow use of a smaller volume. 
 * The huge range in flows must be accommodated!
@@ -35,3 +40,4 @@
 ### Plate Settler
 * The ability of plate settlers to capture flocs is apparently far from the theoretical value that would be estimated based on the capture velocity. We should see if we can find research to learn how far from theoretical the performance is.
 * Is there any method to compare plate settler designs to see how close they are to theoretical performance? It should be possible to do this with a particle counter.
+* Plate settler spacing could be optimized to reduce the overall size of the sedimentor
