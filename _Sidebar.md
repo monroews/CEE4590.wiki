@@ -8,8 +8,8 @@
 ## [[Syllabus]]
 * [[Design Challenges]]
 * [[Capstone Design Project]]
-   * [[Designing a treatment train]]
    * [[LA WTP]]
+   * [[Designing a treatment train]]
 * [[Prelims]]
 * [[Learning Outcomes]]
 
