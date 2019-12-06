@@ -10,6 +10,7 @@
 * [[Capstone Design Project]]
    * [[LA WTP]]
    * [[Designing a treatment train]]
+   * [[Example treatment trains]]
 * [[Prelims]]
 * [[Learning Outcomes]]
 
