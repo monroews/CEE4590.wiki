@@ -40,7 +40,23 @@ Engineering-Specific Barriers to rendering social justice visible
 
 "The test of our progress is not whether we add more to the abundance of those who have much, it is whether we provide enough for those who have too litle." (FDR January 20, 1937) (159)
 
-by teaching students to make assumptions, analyze, and design in order to **increase opportunities and resources, reduce imposed risks and harms, and enhance the human capabilities** of those groups that have been traditionally ignored by engineering, introducing E4SJ criteria will contribution to enhancing the societal relevance of engineering education. (216)
+by teaching students to make assumptions, analyze, and design in order to *increase opportunities and resources, reduce imposed risks and harms, and enhance the human capabilities* of those groups that have been traditionally ignored by engineering, introducing E4SJ criteria will contribution to enhancing the societal relevance of engineering education. (216)
+
+For historical, political, economic, organization, and other reasons, engineering education remains "one of the most traditional and resistant-to-change ares of higher education. (244)
+
+## Supporting students interested in E4SJ beyond the classroom
+
+We mentor our students who are committed to SJ to present themselves as
+* *More effective communicators* now that they have learned to listen contextually to different perspectives and have learned to work with people who think differently than them; this is vital as communication is often listed as the most important skill for engineering graduates, and listening is often value yet the least understood and formally learned
+* *Big-picture thinkers* capable of identifying broader social implications now that they have learned to identify structural conditions behind engineering systems and designs
+* *More socially responsible* engineers now that they have learned how to increase opportunities and resources, reduce imposed risks and harms, and enhance human capabilities through engineering problem solving and design - this is especially valuable for companies with CSR initiatives.
+
+Not all companies are created equal. Learn the differences among them in order to make better employment decisions so they can continue developing their commitment to SJ
+
+* Profit-driven companies who may only care about the bottom line by reporting profits to shareholders every quarter and care little about the quality of engineering work, or the company's social responsibility or the conditions of its workers
+* Engineering-focused companies who focus mostly on the "technical" aspects of engineering and do not value employees involvement, for example, in human centered design, or volunteering in community service
+* Employee-owned companies that are managed for and by employees with deep commitments to their wellbeing as well as those of the communities around them
+Environmentally and socially responsible companies who have series objectives and resources dedicated to CSR. For example, they can examine companies' CSR practices (not their mission statements, which all sound great) to see if they go beyond philanthropy and volunteering to actually place at the core of business practices promoting the wellbeing of the environment and their stakeholders (especially nearby communities and workers). (251)
 
 
 Engineering Justice
