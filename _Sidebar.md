@@ -17,3 +17,4 @@
 ## [[Resources]]
 * [[Online lectures]]
 * [AguaClara Textbook](https://aguaclara.github.io/Textbook/)
+* [[Engineering Justice]]
