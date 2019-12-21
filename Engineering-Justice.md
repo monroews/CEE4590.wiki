@@ -63,4 +63,4 @@ Engineering Justice
 Transforming Engineering Education and Practice
 
 Jon A Leydens, Juan C. Lucena
-IEEE PCS Professional Engineering Communication Series: Trace Nathans-Kelly, Series Editor (2018)
+IEEE PCS Professional Engineering Communication Series: Traci Nathans-Kelly, Series Editor (2018)
