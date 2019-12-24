@@ -1,6 +1,6 @@
 The Teaching Assistants are:   
 
-* [unknown](mailto:unknown@cornell.edu)
+* [Jillian Whiting](mailto:jpw236@cornell.edu)
 * [unknown](mailto:unknown@cornell.edu)
 
 For technical assistance with Python, Atom, etc., you can also contact
