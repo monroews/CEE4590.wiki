@@ -2,7 +2,7 @@
 |---|---|---|
 |[Introduction to Water](https://github.com/monroews/CEE4590/raw/master/YJC_Lectures/00_Water_Intro.pdf)|[lec 1](https://cornell.mediasite.com/Mediasite/Play/93dac5abd79d41829b71a94ec044e43d1d)||
 |[Contaminants](https://github.com/monroews/CEE4590/raw/master/YJC_Lectures/01_Contaminants.pdf)|||
-|[Select Unit Operations](https://github.com/monroews/CEE4590/raw/master/YJC_Lectures/02_Select_Unit_Ops.pdf)|[lec 1](https://github.com/monroews/CEE4590/raw/master/YJC_Lectures/02_Select_Unit_Ops.mp4)|[Chapter 23](https://viewer.books24x7.com/assetviewer.aspx?bookid=46187&chunkid=268047476&rowid=5726#5726&resumebookmarkid=117c9faa-958c-e911-a7ed-0050569562bd)|
+|[Select Unit Operations](https://github.com/monroews/CEE4590/raw/master/YJC_Lectures/02_Select_Unit_Ops.pdf)|[lec 1](https://github.com/monroews/CEE4590/raw/master/YJC_Lectures/02_Select_Unit_Ops.mp4)|[Chapter 23](https://onlinelibrary-wiley-com.proxy.library.cornell.edu/doi/10.1002/9781118131473.ch23)|
 |[Intake to Coagulation](https://github.com/monroews/CEE4590/raw/master/YJC_Lectures/03_Intake_to_Coagulation.pdf)|[lec 1](https://github.com/monroews/CEE4590/raw/master/YJC_Lectures/03_Intake_to_Coagulation.mp4)||
 |[Flocculation](https://github.com/monroews/CEE4590/raw/master/YJC_Lectures/04_Floc.pdf)||[Chapter 9](https://viewer.books24x7.com/assetviewer.aspx?bookid=46187&chunkid=120277812&rowid=1727#1727&resumebookmarkid=117c9faa-958c-e911-a7ed-0050569562bd)|
 |[Sedimentation](https://github.com/monroews/CEE4590/raw/master/YJC_Lectures/05_Sed.pdf)||[Chapter 10](https://viewer.books24x7.com/assetviewer.aspx?bookid=46187&chunkid=235437545&rowid=2058#2058&resumebookmarkid=117c9faa-958c-e911-a7ed-0050569562bd)|
