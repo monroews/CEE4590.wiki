@@ -1,4 +1,7 @@
-The following is from John Erickson in response to my question about what makes design of water treatment plants challenging and interesting.
+## Consultant perspective on the design process
+From the consulting perspective, what normally happens is some water quality expert already knows the top 3 - 5 technologies or combination of technologies that are most appropriate for the water being treated.  Then we start doing a deeper dive into different vendors that offer those technologies, talk to the vendor representatives about what their technology can do, if there are any concerns that it won't work given the starting water quality and the requirements that need to be met, prices, maybe piloting.   A consulting practice would never really being trying to figure out which of the 10+ treatment technologies is a good fit, it would be narrowed down to 4 - 5 different technologies (and probably at least two would be used in conjunction with each other) pretty fast.  Then the next step is really manufacturers/vendors. 
+
+## The following is from John Erickson in response to my question about what makes design of water treatment plants challenging and interesting.
 
 1. Every situation is a little different. So even if the processes and equipment are out there "on the shelf" it still takes quite a bit of engineering to select the correct ones and make sure they work well together. For example:
    * Plants in the U.S. are often designed to manage quite a few water quality parameters in addition to turbidity and microbes, both at the plant and in the distribution system (examples below).
@@ -27,7 +30,19 @@ Most water and wastewater projects in the U.S. are "design-bid-build", meaning t
    * Getting the design permitted by the state regulator
    * Getting all of this done efficiently to stay within the design budget for the project
 
-If I were making a WTP design project I'd have it be a modification or expansion of an existing facility and try to include these 3 components:
+## Michael Adelman's reflections on treatment train design
+In many cases, what the process will be is known in advance.  Projects like rehabilitating media filters, installing a CO2 feed system for pH control, etc. get right into sizing and detailed design because we know from the beginning which process will be used.  That said, “what contaminants are we dealing with and what is the best process to treat them” is a question we’ve had to deal with a number of times, and typically the best answer is found by doing some preliminary sizing and cost calcs.  In other words, great teaching material!
+
+Here are some examples from Michael Adelman and Tori Klug:
+
+* Groundwater with high VOCs, metals, and 1,4-dioxane à treatment train of air stripping, ion exchange resin, UVAOP (with hydrogen peroxide dosed), GAC. Could discuss tradeoff of air stripping capacity versus GAC volume/changeout frequency for VOC removal (VOCs will also be destroyed in UVAOP, which is required for 1,4-dioxane removal). GAC would need to be used to quench peroxide residual if a drinking water application, could also discuss removing GAC (and thus relying on air strippers and UVAOP for VOC removal) if quenching of peroxide residual is not necessary (e.g., discharge to sewer). Could remove air strippers and rely on GAC and UVAOP for VOC removal. Could be interesting to make up concentrations for some VOCs to show when one process might be more appropriate than the other, and how individual VOC Henry’s law constants and adsorption parameters can play a role in determining which treatment process is preferable and in governing sizing/media changeout. Could also present a scenario in which you just have VOCs and treat using air stripping or GAC, then find 1,4-dioxane and need to add UVAOP and determine if air stripping/GAC will still be necessary after accounting for VOC destruction in UVAOP.
+* Groundwater with high arsenic and rising nitrate levels à arsenic adsorption filters and/or RO. Could present different concentrations and think through tradeoffs of each process (e.g., differences in capital and O&M costs) at different concentrations of arsenic and nitrate, and see when RO will be necessary to remove nitrate given groundwater quality projections.
+* Chino Desalter Authority VOC studies.  The Chino Desalter Authority operates two RO plants treating brackish groundwater.  Some of their wells are impacted by various VOC plumes, and we did a few studies for them about how best to address TCE and 1,2,3-TCP with some combination of their existing treatment systems and new potential processes.  Content includes adsorption, stripping (i.e. repurposing decarbonators), advanced oxidation, and RO.
+* Las Virgenes and Santa Monica water reuse studies.  We did some conceptual-level studies a few years ago that led to ongoing potable reuse projects.  At Las Virgenes, water recycling helped them solve a water supply/storage problem and our treatment contribution was to flesh out Full Advanced Treatment (MF-RO-AOP), and for Santa Monica we evaluated stormwater treatment upgrades AND potable reuse as a way to achieve more water independence.  
+* Stormwater and potable reuse are hot topics and might be good to include in the class.  
+* Pure Water San Diego could be a good example here – extra treatment processes for closer to direct potable reuse!
+
+## If John Erickson were making a WTP design project he would have it be a modification or expansion of an existing facility and try to include these 3 components:
 
    1. Data analysis:
       * Drawings of existing plant you're modifying
