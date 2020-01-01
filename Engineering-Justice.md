@@ -1,4 +1,4 @@
-How can engineers prepare for a world tht demands their engagement with justice? A central argument of this book is that engineering education is presently mismatched iwth what is needed in engineering practice, and does not prepare engineers to meet the responsibilities of the profession. Today's typical engineering students graduate ill-equipped to properly frame and define engineering problems and solution spaces, to adequately identify the benefits and constraints of engineering, to holistically conceive of sustainability in their work, and to commit fully to dismantle power and privilege in an effort to foster diversity and inclusion. (xix)
+How can engineers prepare for a world that demands their engagement with justice? A central argument of this book is that engineering education is presently mismatched with what is needed in engineering practice, and does not prepare engineers to meet the responsibilities of the profession. Today's typical engineering students graduate ill-equipped to properly frame and define engineering problems and solution spaces, to adequately identify the benefits and constraints of engineering, to holistically conceive of sustainability in their work, and to commit fully to dismantle power and privilege in an effort to foster diversity and inclusion. (xix)
 
 E4SJ - Engineering-for-Social-Justice
 * Who benefits and who does not?
@@ -38,7 +38,7 @@ Engineering-Specific Barriers to rendering social justice visible
 
 "In these days of difficulty, we Americans everywhere must and shall choose the path of social justice. The path of faith, the path of hope, and the path of love toward our fellow man." (FDR October 2, 1932) (159)
 
-"The test of our progress is not whether we add more to the abundance of those who have much, it is whether we provide enough for those who have too litle." (FDR January 20, 1937) (159)
+"The test of our progress is not whether we add more to the abundance of those who have much, it is whether we provide enough for those who have too little." (FDR January 20, 1937) (159)
 
 by teaching students to make assumptions, analyze, and design in order to *increase opportunities and resources, reduce imposed risks and harms, and enhance the human capabilities* of those groups that have been traditionally ignored by engineering, introducing E4SJ criteria will contribution to enhancing the societal relevance of engineering education. (216)
 
@@ -55,8 +55,8 @@ Not all companies are created equal. Learn the differences among them in order t
 
 * Profit-driven companies who may only care about the bottom line by reporting profits to shareholders every quarter and care little about the quality of engineering work, or the company's social responsibility or the conditions of its workers
 * Engineering-focused companies who focus mostly on the "technical" aspects of engineering and do not value employees involvement, for example, in human centered design, or volunteering in community service
-* Employee-owned companies that are managed for and by employees with deep commitments to their wellbeing as well as those of the communities around them
-Environmentally and socially responsible companies who have series objectives and resources dedicated to CSR. For example, they can examine companies' CSR practices (not their mission statements, which all sound great) to see if they go beyond philanthropy and volunteering to actually place at the core of business practices promoting the wellbeing of the environment and their stakeholders (especially nearby communities and workers). (251)
+* Employee-owned companies that are managed for and by employees with deep commitments to their well being as well as those of the communities around them
+Environmentally and socially responsible companies who have series objectives and resources dedicated to CSR. For example, they can examine companies' CSR practices (not their mission statements, which all sound great) to see if they go beyond philanthropy and volunteering to actually place at the core of business practices promoting the well being of the environment and their stakeholders (especially nearby communities and workers). (251)
 
 
 Engineering Justice
