@@ -15,6 +15,6 @@
 * [[Learning Outcomes]]
 
 ## [[Resources]]
-* [[Online lectures]]
+* [[Resource Matrix]]
 * [AguaClara Textbook](https://aguaclara.github.io/Textbook/)
 * [[Engineering Justice]]
