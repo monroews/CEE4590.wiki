@@ -2,6 +2,7 @@
 
 * [Los Angeles Aqueduct: wikipedia](https://en.wikipedia.org/wiki/Los_Angeles_Aqueduct)
 * [Los Angeles Department of Water and Power: LADWP](https://www.ladwp.com/ladwp/faces/ladwp/aboutus/a-water/a-w-factandfigures?_adf.ctrl-state=t9gnp6n4a_33&_afrLoop=709121042583253)
+* [UV disinfection plant](http://www.iuva.org/resources/2018_IUVA_Americas_Conference/Technical-Proceedings/Municipal%20Water%20-%20Wastewater%202/Cotton-Christine.pdf)
 * Why is [arsenic in this surface water](https://github.com/monroews/CEE4590/raw/master/LADWP/LA_Water_and_Arsenic.pdf)?
 
 # Project Introduction
