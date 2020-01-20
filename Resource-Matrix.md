@@ -22,3 +22,5 @@
 | Manifolds |  |  |  | [Hydraulics Intro](https://aguaclara.github.io/Textbook/Hydraulics/Hydraulics_Intro.html)| | 
 | Review | [pdf](https://github.com/monroews/CEE4590/raw/master/YJC_Lectures/15_Review.pdf) | [lec 1](https://github.com/monroews/CEE4590/raw/master/YJC_Lectures/15_Review.mp4) |  | | | 
 | Career Opportunities | [pdf](https://github.com/monroews/CEE4590/raw/master/YJC_Lectures/26_Career_Options.pdf) |  |  | | | 
+
+see [Table 20-1 in MWH](https://onlinelibrary-wiley-com.proxy.library.cornell.edu/doi/10.1002/9781118131473.ch20) for general effectiveness of water treatment processes.
