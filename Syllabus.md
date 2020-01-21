@@ -1,19 +1,19 @@
 | Date |Day | Lecture Topic | Readings | Assignments |
 | ---|---|---|---|---|
 | 01/21 |Tu |  [Introduction](https://github.com/monroews/CEE4590/raw/master/Lectures/Introduction.pptx) | [AguaClara Tutorial](https://aguaclara.github.io/aguaclara_tutorial/) | |
-| 01/23 |Th |  [Water Quality](https://github.com/monroews/CEE4590/raw/master/Lectures/Water%20Quality.pptx) | [MWH Chapters 1-4]() | [Initial Survey](https://docs.google.com/forms/d/e/1FAIpQLSeikEh1iRFki6wr5YhCVjybGWog6QYiNNyqQFaH6gZ6-m3OYQ/viewform) |
-| 01/28 |Tu |  [Water Quality](https://github.com/monroews/CEE4590/raw/master/Lectures/Water%20Quality.pptx) | [MWH Chapters 1-5]() | |
-| 01/30 |Th |  [Particles and Pathogens](https://github.com/monroews/CEE4590/raw/master/Lectures/Particles%20and%20Pathogens.pptx) | |[Python Introduction](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Python_DC.ipynb) |
+| 01/23 |Th |  [Water Quality](https://github.com/monroews/CEE4590/raw/master/Lectures/Water%20Quality.pptx) | [MWH Chapters 1-4](https://newcatalog.library.cornell.edu/catalog/10507437) | [Initial Survey](https://docs.google.com/forms/d/e/1FAIpQLSeikEh1iRFki6wr5YhCVjybGWog6QYiNNyqQFaH6gZ6-m3OYQ/viewform) |
+| 01/28 |Tu |  [Water Quality](https://github.com/monroews/CEE4590/raw/master/Lectures/Water%20Quality.pptx) | ||
+| 01/30 |Th |  [Particles and Pathogens](https://github.com/monroews/CEE4590/raw/master/Lectures/Particles%20and%20Pathogens.pptx) | [MWH Chapters 9-13](https://newcatalog.library.cornell.edu/catalog/10507437) | [Python Introduction](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Python_DC.ipynb) |
 | 02/04 |Tu |  [Particles and Pathogens](https://github.com/monroews/CEE4590/raw/master/Lectures/Particles%20and%20Pathogens.pptx) | ||
-| 02/06 |Th |  [Dissolved Chemicals](https://github.com/monroews/CEE4590/raw/master/Lectures/Dissolved%20Chemicals.pptx) | |[Particles and Pathogens](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Particles_and_Pathogens_DC.ipynb) |
+| 02/06 |Th |  [Dissolved Chemicals](https://github.com/monroews/CEE4590/raw/master/Lectures/Dissolved%20Chemicals.pptx) | [MWH Chapters 15-18](https://newcatalog.library.cornell.edu/catalog/10507437) | [Particles and Pathogens](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Particles_and_Pathogens_DC.ipynb) |
 | 02/11 |Tu |  [Dissolved Chemicals](https://github.com/monroews/CEE4590/raw/master/Lectures/Dissolved%20Chemicals.pptx) | ||
-| 02/13 |Th |  [Unit Process Selection](https://github.com/monroews/CEE4590/raw/master/Lectures/Unit%20Process%20Selection.pptx) | [MWH 4-4](https://onlinelibrary-wiley-com.proxy.library.cornell.edu/doi/pdf/10.1002/9781118131473.ch4) | [Dissolved Chemicals](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Dissolved_Chemicals_DC.ipynb) |
+| 02/13 |Th |  [Unit Process Selection](https://github.com/monroews/CEE4590/raw/master/Lectures/Unit%20Process%20Selection.pptx) | [MWH 4-4](https://newcatalog.library.cornell.edu/catalog/10507437) | [Dissolved Chemicals](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Dissolved_Chemicals_DC.ipynb) |
 | 02/18 |Tu |  Unit Process Selection | ||
-| 02/20 |Th |  [Review](https://github.com/monroews/CEE4590/raw/master/Lectures/Review.pptx) | |[Prelim 1]() |
+| 02/20 |Th |  [Review](https://github.com/monroews/CEE4590/raw/master/Lectures/Review.pptx) | ||
 | 02/25 |Tu |  February break | ||
 | 02/27 |Th |  [Project Introduction (T&M)](https://github.com/monroews/CEE4590/raw/master/Lectures/Project%20Introduction%20(T&M).pptx) | [Scope of Work](https://github.com/monroews/CEE4590/raw/master/LADWP/Fairmont%20Sedimentation%20Plant%20Scope%20of%20Work%20_FINAL%2006-01-17.pdf) | |
 | 03/03 |Tu |  [Arsenic](https://github.com/monroews/CEE4590/raw/master/Lectures/Arsenic.pptx) | [Example preliminary design reports](https://github.com/monroews/CEE4590/raw/master/Filter%20projects) | |
-| 03/05 |Th |  [](https://github.com/monroews/CEE4590/raw/master/Lectures/.pptx) | ||
+| 03/05 |Th |  [](https://github.com/monroews/CEE4590/raw/master/Lectures/.pptx) | |[Prelim 1]() |
 | 03/10 |Tu |  [Flocculation Model](https://github.com/monroews/CEE4590/raw/master/Lectures/Flocculation%20Model.pptx) | ||
 | 03/12 |Th |  [](https://github.com/monroews/CEE4590/raw/master/Lectures/.pptx) | |[Arsenic Options](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Arsenic_Options_DC.ipynb) |
 | 03/17 |Tu |  Alternatives Assessment Presentations | [Alternatives Assessment]() | |
@@ -31,5 +31,4 @@
 | 04/28 |Tu |  [](https://github.com/monroews/CEE4590/raw/master/Lectures/.pptx) | ||
 | 04/30 |Th |  Final Project Presentations | ||
 | 05/05 |Tu |  Final Project Presentations | [Final Report]() | [Final Report]() |
-| 05/16 |Sa |   | ||
-| 05/17 |Su |   | ||
+| 05/11 |Mo |  Final at 9 am | ||
