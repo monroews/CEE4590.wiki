@@ -1,7 +1,7 @@
 ## [[Home]]
 * [[Instructor]]
 * [[TAs]]
-* [MWH Textbook](https://newcatalog.library.cornell.edu/catalog/10507437)
+* [MWH Textbook](https://onlinelibrary-wiley-com.proxy.library.cornell.edu/doi/10.1002/9781118131473)
 * [[Team Expectations]]
 * [[Grading]]
 
