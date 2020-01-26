@@ -1,6 +1,7 @@
 The Teaching Assistants are:   
 
 * [Jillian Whiting](mailto:jpw236@cornell.edu)
+* [Eirini Sarri](es859@cornell.edu)
 * [Ellie Beaudry](mailto:eb562@cornell.edu)
 * [Nina Blahut](mailto:nab238@cornell.edu)
 
