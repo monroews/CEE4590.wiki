@@ -6,8 +6,8 @@ The Teaching Assistants are:
 * [Nina Blahut](mailto:nab238@cornell.edu)
 
 Office hours
-* yday: x:xx in xxx Hollister
+Wednesday: 5:00 pm to 6:00 pm  in  Hollister
 
-
+Thursday: 5:00 pm ot 6:00 pm in  Hollister
 
 If no students arrive in the first 15 minutes, office hours will be cancelled. Contact the TAs beforehand if you will be arriving after the first 15 minutes.
