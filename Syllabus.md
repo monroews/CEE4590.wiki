@@ -1,13 +1,14 @@
 | Date |Day | Lecture Topic | Readings | Assignments |
 | ---|---|---|---|---|
 | 01/21 |Tu |  [Introduction](https://github.com/monroews/CEE4590/raw/master/Lectures/Introduction.pptx) | [AguaClara Tutorial](https://aguaclara.github.io/aguaclara_tutorial/) | |
-| 01/23 |Th |  [Water Quality](https://github.com/monroews/CEE4590/raw/master/Lectures/Water%20Quality.pptx) | [MWH Chapters 1-4](https://newcatalog.library.cornell.edu/catalog/10507437) | [Initial Survey](https://docs.google.com/forms/d/e/1FAIpQLSeikEh1iRFki6wr5YhCVjybGWog6QYiNNyqQFaH6gZ6-m3OYQ/viewform) |
+| 01/23 |Th |  [Introduction](https://github.com/monroews/CEE4590/raw/master/Lectures/Introduction.pptx) | [MWH Chapters 1-4](https://onlinelibrary-wiley-com.proxy.library.cornell.edu/doi/10.1002/9781118131473) | [Initial Survey](https://docs.google.com/forms/d/e/1FAIpQLSeikEh1iRFki6wr5YhCVjybGWog6QYiNNyqQFaH6gZ6-m3OYQ/viewform) |
 | 01/28 |Tu |  [Water Quality](https://github.com/monroews/CEE4590/raw/master/Lectures/Water%20Quality.pptx) | ||
-| 01/30 |Th |  [Particles and Pathogens](https://github.com/monroews/CEE4590/raw/master/Lectures/Particles%20and%20Pathogens.pptx) | [MWH Chapters 9-13](https://newcatalog.library.cornell.edu/catalog/10507437) | [Python Introduction](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Python_DC.ipynb) |
+| 01/30 |Th |  [Particles and Pathogens](https://github.com/monroews/CEE4590/raw/master/Lectures/Particles%20and%20Pathogens.pptx) | [MWH Chapters 9-13](https://onlinelibrary-wiley-com.proxy.library.cornell.edu/doi/10.1002/9781118131473) | [Python Introduction](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Python_DC.ipynb) |
 | 02/04 |Tu |  [Particles and Pathogens](https://github.com/monroews/CEE4590/raw/master/Lectures/Particles%20and%20Pathogens.pptx) | ||
-| 02/06 |Th |  [Dissolved Chemicals](https://github.com/monroews/CEE4590/raw/master/Lectures/Dissolved%20Chemicals.pptx) | [MWH Chapters 15-18](https://newcatalog.library.cornell.edu/catalog/10507437) | [Particles and Pathogens](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Particles_and_Pathogens_DC.ipynb) |
+| 02/06 |Th |  [Dissolved Chemicals](https://github.com/monroews/CEE4590/raw/master/Lectures/Dissolved%20Chemicals.pptx) | [MWH Chapters 15-18](https://onlinelibrary-wiley-com.proxy.library.cornell.edu/doi/10.1002/9781118131473) | [Particles and Pathogens](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Particles_and_Pathogens_DC.ipynb) |
 | 02/11 |Tu |  [Dissolved Chemicals](https://github.com/monroews/CEE4590/raw/master/Lectures/Dissolved%20Chemicals.pptx) | ||
-| 02/13 |Th |  [Unit Process Selection](https://github.com/monroews/CEE4590/raw/master/Lectures/Unit%20Process%20Selection.pptx) | [MWH 4-4](https://newcatalog.library.cornell.edu/catalog/10507437) | [Dissolved Chemicals](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Dissolved_Chemicals_DC.ipynb) |
+| 02/13 |Th |  [Unit Process Selection](https://github.com/monroews/CEE4590/raw/master/Lectures/Unit%20Process%20Selection.pptx) | [MWH 4-4](https://onlinelibrary-wiley-com.proxy.library.cornell.edu/doi/10.1002/9781118131473) | [Dissolved Chemicals](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Dissolved_Chemicals_DC.ipynb) |
+| 02/16 |Su |  Field trip to City of Ithaca Water Treatment Plant | ||
 | 02/18 |Tu |  Unit Process Selection | ||
 | 02/20 |Th |  [Review](https://github.com/monroews/CEE4590/raw/master/Lectures/Review.pptx) | ||
 | 02/25 |Tu |  February break | ||
