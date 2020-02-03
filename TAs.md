@@ -10,6 +10,6 @@ Tuesday: 5:00 pm to 7:00 pm  in 208 Hollister
 
 Wednesday: 5:00 pm to 7:00 pm in 208 Hollister
 
-Friday: 3:00 pm to 4:00 pm in 202 Hollister 
+Friday: 3:00 pm to 4:00 pm in 162 Hollister 
 
 If no students arrive in the first 15 minutes, office hours will be cancelled. Contact the TAs beforehand if you will be arriving after the first 15 minutes.
