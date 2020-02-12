@@ -8,7 +8,7 @@ The Teaching Assistants are:
 Office hours
 Tuesday: 5:00 pm to 7:00 pm  in 208 Hollister
 
-Wednesday: 5:00 pm to 7:00 pm in 208 Hollister
+Wednesday: 5:00 pm to 7:00 pm in 366 Hollister
 
 Friday: 3:00 pm to 4:00 pm in 162 Hollister 
 
