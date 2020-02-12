@@ -18,15 +18,15 @@
 | 03/10 |Tu |  [Flocculation](https://github.com/monroews/CEE4590/raw/master/Lectures/Flocculation.pptx) | ||
 | 03/12 |Th |   | |[Arsenic Options](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Arsenic_Options_DC.ipynb) |
 | 03/17 |Tu |  [Sedimentation](https://github.com/monroews/CEE4590/raw/master/Lectures/Sedimentation.pptx) | ||
-| 03/19 |Th |  Alternatives Assessment Presentations | [Alternatives Assessment]() | |
+| 03/19 |Th |  Alternatives Assessment Presentations | ||
 | 03/24 |Tu |  [Flow Distribution](https://github.com/monroews/CEE4590/raw/master/Lectures/Flow%20Distribution.pptx) | ||
 | 03/26 |Th |   | |[Prelim 2]() |
 | 03/31 |Tu |  Spring break | ||
 | 04/02 |Th |  Spring break | ||
 | 04/07 |Tu |  [Residuals management](https://github.com/monroews/CEE4590/raw/master/Lectures/Residuals%20management.pptx) | ||
-| 04/09 |Th |   | [Reflections]() | |
+| 04/09 |Th |   | ||
 | 04/14 |Tu |   | ||
-| 04/16 |Th |   | [Draft Final Report]() | [Draft Final Report]() |
+| 04/16 |Th |   | |[Draft Final Report]() |
 | 04/21 |Tu |   | ||
 | 04/23 |Th |   | |[Draft Final Report]() |
 | 04/28 |Tu |   | ||
