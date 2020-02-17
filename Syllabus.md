@@ -10,7 +10,7 @@
 | 02/13 |Th |  [Particles and Pathogens](https://github.com/monroews/CEE4590/raw/master/Lectures/Particles%20and%20Pathogens.pptx) | [MWH 4-4](https://onlinelibrary-wiley-com.proxy.library.cornell.edu/doi/10.1002/9781118131473) | [Particles and Pathogens](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Particles_and_Pathogens_DC.ipynb) |
 | 02/16 |Su |  Field trip to City of Ithaca Water Treatment Plant (10 am to 12 noon) | ||
 | 02/18 |Tu |  [Particles and Pathogens](https://github.com/monroews/CEE4590/raw/master/Lectures/Particles%20and%20Pathogens.pptx) | ||
-| 02/20 |Th |  [Review](https://github.com/monroews/CEE4590/raw/master/Lectures/Review.pptx) | |[Unit Processes](https://canvas.cornell.edu/courses/13610/assignments/92387) |
+| 02/20 |Th |  [Review](https://github.com/monroews/CEE4590/raw/master/Lectures/Review.pptx) | |[Unit Processes]() |
 | 02/25 |Tu |  February break | ||
 | 02/27 |Th |  [Arsenic](https://github.com/monroews/CEE4590/raw/master/Lectures/Arsenic.pptx) | [Example preliminary design reports](https://github.com/monroews/CEE4590/raw/master/Filter%20projects) | |
 | 03/03 |Tu |  [Arsenic](https://github.com/monroews/CEE4590/raw/master/Lectures/Arsenic.pptx) | ||
