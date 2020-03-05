@@ -43,3 +43,7 @@ The size of the facility will require multiple stages of splitting the flow to s
 * The ability of plate settlers to capture flocs is apparently far from the theoretical value that would be estimated based on the capture velocity. We should see if we can find research to learn how far from theoretical the performance is.
 * Is there any method to compare plate settler designs to see how close they are to theoretical performance? It should be possible to do this with a particle counter.
 * Plate settler spacing could be optimized to reduce the overall size of the sedimentor
+
+
+## CAD drawings (recommendation from a former student)
+I would definitely recommend using Onshape. But expecting CAD designs from students who are initially unfamiliar with CAD in one semester is a tall order. If they have experience with Fusion, it is relatively seamless to switch over. They could look at any of the [online Onshape courses](https://learn.onshape.com/). 
