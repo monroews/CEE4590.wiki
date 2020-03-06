@@ -14,13 +14,13 @@
 | 02/25 |Tu |  February break | ||
 | 02/27 |Th |  [Arsenic](https://github.com/monroews/CEE4590/raw/master/Lectures/Arsenic.pptx) | [Example preliminary design reports](https://github.com/monroews/CEE4590/raw/master/Filter%20projects) | [Unit Processes](https://canvas.cornell.edu/courses/13610/assignments/92387) |
 | 03/03 |Tu |  [Arsenic](https://github.com/monroews/CEE4590/raw/master/Lectures/Arsenic.pptx) | ||
-| 03/05 |Th |  Project Introduction (Tori Klug) | [Scope of Work](https://github.com/monroews/CEE4590/raw/master/LADWP/Fairmont%20Sedimentation%20Plant%20Scope%20of%20Work%20_FINAL%2006-01-17.pdf) | [Prelim 1](https://colab.research.google.com/github/monroews/CEE4590/blob/master/prelims/Prelim1_2020.ipynb) |
-| 03/10 |Tu |  [Flocculation](https://github.com/monroews/CEE4590/raw/master/Lectures/Flocculation.pptx) | ||
-| 03/12 |Th |   | |[Arsenic Options](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Arsenic_Options_DC.ipynb) |
+| 03/05 |Th |  Project Introduction (Michael Adelman and Tori Klug) | [Scope of Work](https://github.com/monroews/CEE4590/raw/master/LADWP/Fairmont%20Sedimentation%20Plant%20Scope%20of%20Work%20_FINAL%2006-01-17.pdf) | [Prelim 1](https://colab.research.google.com/github/monroews/CEE4590/blob/master/prelims/Prelim1_2020.ipynb) |
+| 03/10 |Tu |  [Project organization](https://github.com/monroews/CEE4590/raw/master/Lectures/Project%20organization.pptx) | ||
+| 03/12 |Th |  Flocculation | |[Arsenic Options](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Arsenic_Options_DC.ipynb) |
 | 03/17 |Tu |  [Sedimentation](https://github.com/monroews/CEE4590/raw/master/Lectures/Sedimentation.pptx) | ||
 | 03/19 |Th |  Alternatives Assessment Presentations | ||
 | 03/24 |Tu |  [Flow Distribution](https://github.com/monroews/CEE4590/raw/master/Lectures/Flow%20Distribution.pptx) | ||
-| 03/26 |Th |   | |[Prelim 2](https://colab.research.google.com/github/monroews/CEE4590/blob/master/prelims/Prelim2_2020.ipynb) |
+| 03/26 |Th |  Pearland Surface Water (Carol Serna and Greg Pope) | |[Prelim 2](https://colab.research.google.com/github/monroews/CEE4590/blob/master/prelims/Prelim2_2020.ipynb) |
 | 03/31 |Tu |  Spring break | ||
 | 04/02 |Th |  Spring break | ||
 | 04/07 |Tu |  [Residuals management](https://github.com/monroews/CEE4590/raw/master/Lectures/Residuals%20management.pptx) | ||
