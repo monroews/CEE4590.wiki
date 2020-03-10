@@ -1,7 +1,16 @@
 Students will provide a detail process design of conventional and/or emerging drinking water treatment trains design based on a given water quality matrix and treatment objectives. Information and design requirements of the project will be given to the students at the beginning of the course. Considerations for each design component of the project, including relevant quality regulations and requirements, will be covered in the homework assignments as the course progresses. Each team will provide an oral presentation of the design update during the midpoint of the course as well as a final design presentation at the end of the course. 
 
-## Proposal
-The proposal will be in response to a Request For Proposals (RFP) from a client. The proposal will include a description of the need, the pertinent regulatory constraints, the key constraints provided by the site and available budget, and a preliminary list of potential strategies to need(s) described in the RFP. 
+## Process Design Criteria
+* Constraints
+  * relevant regulations 
+  * site and budget
+  * process capabilities
+  * ease of use and O&M
+* Treatment objectives
+* Mass and volumetric flow rates
+* Energy requirements
+* Water surface elevation changes
+* Ranking of potential strategies to meet treatment objectives
 
 ## Preliminary Design
 Describe your general plan for solving the problem. Create as much detail about the steps you will need to take to solve the problem as you can. Taking the time to think about the detailed steps will help you divide up tasks and work efficiently. Include a list of important constraints, tradeoffs, perceived operator/user specifications, major design alternatives, and comparison of the major design alternatives according to the constraints that you have identified. Create a table comparing alternatives and your evaluation of which alternatives are most viable.
