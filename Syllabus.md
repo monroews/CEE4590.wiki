@@ -18,7 +18,7 @@
 | 03/10 |Tu |  [Project organization](https://github.com/monroews/CEE4590/raw/master/Lectures/Project%20organization.pptx) | ||
 | 03/12 |Th |  [Rapid Mix and Flocculation](https://github.com/monroews/CEE4590/raw/master/Lectures/Rapid%20Mix%20and%20Flocculation.pptx) | |[Fairmont Intro](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Fairmont_Intro_DC.ipynb) |
 | 03/17 |Tu |  [Sedimentation](https://github.com/monroews/CEE4590/raw/master/Lectures/Sedimentation.pptx) | ||
-| 03/19 |Th |  [Chemicals and Residuals management](https://github.com/monroews/CEE4590/raw/master/Lectures/Chemicals%20and%20Residuals%20management.pptx) | ||
+| 03/19 |Th |  [Chemicals and Residuals](https://github.com/monroews/CEE4590/raw/master/Lectures/Chemicals%20and%20Residuals.pptx) | ||
 | 03/24 |Tu |  [Flow Distribution](https://github.com/monroews/CEE4590/raw/master/Lectures/Flow%20Distribution.pptx) | ||
 | 03/26 |Th |  Pearland Surface Water (Carol Serna and Greg Pope) | |[Basis of Design Criteria](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
 | 03/31 |Tu |  Spring break | ||
