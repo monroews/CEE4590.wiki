@@ -24,8 +24,8 @@ Developing a variable naming convention that is shared by all teams so that the 
 ## Preliminary Presentation
 Each team will present their basis of design to the entire group and to the client. We will dedicate two class periods to these presentations. Each presentation should be 10 minutes and then there will be up to 10 minutes for questions and discussion.
 
-## Basis of Design Report (BODR) (Comprehensive)
-Integrate the individual reports into a single comprehensive BODR.
+## Basis of Design Report (BODR) (Plant)
+Integrate the individual reports into a single comprehensive BODR for the FSP.
 Include a 1 page executive summary at the beginning of your report.
 Write in paragraph format so that your work is easy to understand. The report must be organized with text used to introduce and explain equations, images, and design methods. Explain the regulatory and client needs, the constraints, the  physics of the problem, and how they influence your solution scheme(s). Document your sources of information with in-text citations and a bibliography. Present each equation using Latex. Clearly explain which equations you developed and which equations you have adopted from other sources. Include the code with all supporting design calculations in the appendix. Document ALL code calculations step by step including why you are doing the calculation. If you need to display results in a table, use a DataFrame to make a nicely formatted result that changes with input parameters.  Make sure to not break dependency in the design steps. Thus a change to the constraints provided by the client should automatically create new specifications for the design. Include sketches (consider linking to Onshape) that show the geometry of your system.
 Include a high level comparison, evaluation, and proposed design making strategy for major alternatives that you want the client to consider.
