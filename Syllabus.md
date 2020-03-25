@@ -16,20 +16,20 @@
 | 03/03 |Tu |  [Arsenic](https://github.com/monroews/CEE4590/raw/master/Lectures/Arsenic.pptx) | ||
 | 03/05 |Th |  [Fairmont_Sed_Plant_Intro](https://github.com/monroews/CEE4590/raw/master/Lectures/Fairmont_Sed_Plant_Intro.pptx) | [Scope of Work](https://github.com/monroews/CEE4590/raw/master/LADWP/Fairmont%20Sedimentation%20Plant%20Scope%20of%20Work%20_FINAL%2006-01-17.pdf) | [Prelim 1](https://colab.research.google.com/github/monroews/CEE4590/blob/master/prelims/Prelim1_2020.ipynb) |
 | 03/10 |Tu |  [Project organization](https://github.com/monroews/CEE4590/raw/master/Lectures/Project%20organization.pptx) | ||
-| 03/12 |Th |  [Rapid Mix and Flocculation](https://github.com/monroews/CEE4590/raw/master/Lectures/Rapid%20Mix%20and%20Flocculation.pptx) | |[Fairmont Intro](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Fairmont_Intro_DC.ipynb) |
-| 03/17 |Tu |  [Sedimentation](https://github.com/monroews/CEE4590/raw/master/Lectures/Sedimentation.pptx) | ||
-| 03/19 |Th |  [Chemicals and Residuals](https://github.com/monroews/CEE4590/raw/master/Lectures/Chemicals%20and%20Residuals.pptx) | ||
-| 03/24 |Tu |  [Flow Distribution](https://github.com/monroews/CEE4590/raw/master/Lectures/Flow%20Distribution.pptx) | ||
-| 03/26 |Th |  Pearland Surface Water (Carol Serna and Greg Pope) | |[Basis of Design Criteria](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
+| 03/12 |Th |  [Rapid Mix and Flocculation](https://github.com/monroews/CEE4590/raw/master/Lectures/Rapid%20Mix%20and%20Flocculation.pptx) | ||
+| 03/17 |Tu |  [](https://github.com/monroews/CEE4590/raw/master/Lectures/.pptx) | ||
+| 03/19 |Th |  [](https://github.com/monroews/CEE4590/raw/master/Lectures/.pptx) | ||
+| 03/24 |Tu |  [](https://github.com/monroews/CEE4590/raw/master/Lectures/.pptx) | ||
+| 03/26 |Th |   | ||
 | 03/31 |Tu |  Spring break | ||
 | 04/02 |Th |  Spring break | ||
-| 04/07 |Tu |  Preliminary Presentations | |[Preliminary Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#preliminary-presentation) |
-| 04/09 |Th |  Preliminary Presentations | |[Preliminary Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#preliminary-presentation) |
+| 04/07 |Tu |   | ||
+| 04/09 |Th |   | |[Fairmont Intro](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Fairmont_Intro_DC.ipynb) |
 | 04/14 |Tu |   | ||
-| 04/16 |Th |   | |[BODR (process)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
-| 04/21 |Tu |   | ||
-| 04/23 |Th |   | |[Prelim 2](https://colab.research.google.com/github/monroews/CEE4590/blob/master/prelims/Prelim2_2020.ipynb) |
+| 04/16 |Th |  Pearland Surface Water (Carol Serna and Greg Pope Date TBD) | |[Basis of Design Criteria](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
+| 04/21 |Tu |  Preliminary Presentations | |[Preliminary Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#preliminary-presentation) |
+| 04/23 |Th |  Houston Water Plant (Peter von Bucher) | |[BODR (process)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
 | 04/28 |Tu |   | ||
-| 04/30 |Th |  Final Project Presentations | |[Final Project Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#final-presentation) |
-| 05/05 |Tu |  Final Project Presentations | |[Final Project Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#final-presentation) |
-| 05/11 |Mo |  Final at 9 am | |[BODR (plant)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-plant) |
+| 04/30 |Th |   | |[Prelim 2](https://colab.research.google.com/github/monroews/CEE4590/blob/master/prelims/Prelim2_2020.ipynb) |
+| 05/05 |Tu |   | ||
+| 05/07 |Th |  Final Project Presentations | |[Final Project Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#final-presentation) |
