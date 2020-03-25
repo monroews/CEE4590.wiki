@@ -9,6 +9,7 @@
 * [[Design Challenges]]
 * [[Capstone Design Project]]
    * [[LA WTP]]
+   * [Go-Bys](https://github.com/monroews/CEE4590/tree/master/LADWP/Go-Bys)
    * [[Designing a treatment train]]
 * [[Prelims]]
 * [[Learning Outcomes]]
