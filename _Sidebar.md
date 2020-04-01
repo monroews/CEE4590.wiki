@@ -8,6 +8,7 @@
 ## [[Syllabus]]
 * [[Design Challenges]]
 * [[Capstone Design Project]]
+   * [teams](https://github.com/monroews/4590FSP/wiki)
    * [[LA WTP]]
    * [[Go-Bys]]
    * [[Designing a treatment train]]
