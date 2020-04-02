@@ -26,7 +26,7 @@
 | 04/07 |Tu |  [Online Intro](https://github.com/monroews/CEE4590/raw/master/Lectures/Online%20Intro.pptx) | ||
 | 04/09 |Th |   | |[Fairmont Intro](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Fairmont_Intro_DC.ipynb) |
 | 04/14 |Tu |   | ||
-| 04/16 |Th |  Pearland Surface Water (Carol Serna and Greg Pope Date TBD) | |[Basis of Design Criteria](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
+| 04/16 |Th |  Pearland Surface Water (Carol Serna and Greg Pope Date TBD) | |[Basis of Design Criteria](https://github.com/monroews/4590FSP/wiki) |
 | 04/21 |Tu |  Preliminary Presentations | |[Preliminary Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#preliminary-presentation) |
 | 04/23 |Th |  Houston Water Plant (Peter von Bucher) | |[BODR (process)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
 | 04/28 |Tu |   | ||
