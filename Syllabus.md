@@ -23,7 +23,7 @@
 | 03/26 |Th |   | ||
 | 03/31 |Tu |  Spring break | ||
 | 04/02 |Th |  Spring break | ||
-| 04/07 |Tu |   | ||
+| 04/07 |Tu |  [Online Intro](https://github.com/monroews/CEE4590/raw/master/Lectures/Online%20Intro.pptx) | ||
 | 04/09 |Th |   | |[Fairmont Intro](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Fairmont_Intro_DC.ipynb) |
 | 04/14 |Tu |   | ||
 | 04/16 |Th |  Pearland Surface Water (Carol Serna and Greg Pope Date TBD) | |[Basis of Design Criteria](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
@@ -33,3 +33,5 @@
 | 04/30 |Th |   | |[Prelim 2](https://colab.research.google.com/github/monroews/CEE4590/blob/master/prelims/Prelim2_2020.ipynb) |
 | 05/05 |Tu |   | ||
 | 05/07 |Th |  Final Project Presentations | |[Final Project Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#final-presentation) |
+| 05/12 |Tu |  Final Project Presentations | |[Final Project Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#final-presentation) |
+| 05/18 | |  Final report due (Date TBD) | |[BODR (plant)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-plant) |
