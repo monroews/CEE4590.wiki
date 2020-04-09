@@ -1,16 +1,18 @@
 Students will provide a detail process design of conventional and/or emerging drinking water treatment trains design based on a given water quality matrix and treatment objectives. Information and design requirements of the project will be given to the students at the beginning of the course. Considerations for each design component of the project, including relevant quality regulations and requirements, will be covered in the homework assignments as the course progresses. Each team will provide an oral presentation of the design update during the midpoint of the course as well as a final design presentation at the end of the course. 
 
 ## Basis of Design Criteria
-Paragraph format.
+Create a branch of our [project repository](https://github.com/MWSteams/4590FSP).
+Open the Google Colab sheet for your team. Use that Google Colab sheet as a template for this assignment.
+By definition all of the project assignments will be open ended. Your goal is to fill in as much relevant information in the Google Colab sheet as you can find in the time you are able to dedicate to this course. 
+
+The priority sections for this assignment are:
+* Task definition
 * Executive summary that highlights dominant constraints and your recommendation for the design
 * Constraints
-  * relevant regulations 
-  * site and budget
-  * process capabilities including process design equations
-  * ease of use and O&M
-* Treatment objectives
-* Create a table ranking potential strategies to meet the treatment objectives and other constraints
-
+* Physics
+* Table of strategies
+* Next steps and Challenges
+  
 ## Basis of Design Report (BODR) (Each process)
 Describe your plan for your process design. 
 Developing a variable naming convention that is shared by all teams so that the BODR will work as a comprehensive document.
