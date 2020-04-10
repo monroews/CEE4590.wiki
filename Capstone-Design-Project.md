@@ -7,7 +7,7 @@ By definition all of the project assignments will be open ended. Your goal is to
 
 The priority sections for this assignment are:
 * Task definition
-* Executive summary that highlights dominant constraints and your recommendation for the design
+* Executive summary that highlights dominant constraints
 * Constraints
 * Physics
 * Table of strategies
