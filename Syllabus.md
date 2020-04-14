@@ -26,12 +26,12 @@
 | 04/07 |Tu |  [Online Intro](https://github.com/monroews/CEE4590/raw/master/Lectures/Online%20Intro.pptx) | ||
 | 04/09 |Th |   | |[Fairmont Intro](https://colab.research.google.com/github/monroews/CEE4590/blob/master/DC/Fairmont_Intro_DC.ipynb) |
 | 04/14 |Tu |   | ||
-| 04/16 |Th |  Pearland Surface Water (Carol Serna and Greg Pope Date TBD) | |[Basis of Design Criteria](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-criteria) |
+| 04/16 |Th |   | |[Basis of Design Criteria](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-criteria) |
 | 04/21 |Tu |  Preliminary Presentations | |[Preliminary Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#preliminary-presentation) |
-| 04/23 |Th |  Houston Water Plant (Peter von Bucher) | |[BODR (process)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
-| 04/28 |Tu |   | ||
-| 04/30 |Th |   | |[Prelim 2](https://colab.research.google.com/github/monroews/CEE4590/blob/master/prelims/Prelim2_2020.ipynb) |
-| 05/05 |Tu |   | ||
-| 05/07 |Th |  Final Project Presentations | |[Final Project Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#final-presentation) |
-| 05/12 |Tu |  Final Project Presentations | |[Final Project Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#final-presentation) |
-| 05/18 | |  Final report due (Date TBD) | |[BODR (plant)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-plant) |
+| 04/23 |Th |  Houston Water Plant (Peter von Bucher) | ||
+| 04/28 |Tu |   | |[BODR (draft)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
+| 04/30 |Th |   | ||
+| 05/05 |Tu |   | |[BODR (draft)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
+| 05/07 |Th |   | ||
+| 05/12 |Tu |   | |[optional draft review]() |
+| 05/18 |Mo |  [Final Project Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#final-presentation) (9 am) | |[BODR (final)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-plant) |
