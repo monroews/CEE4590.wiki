@@ -14,8 +14,7 @@ The priority sections for this assignment are:
 * Next steps and Challenges
   
 ## Basis of Design Report (BODR) (Each process)
-Describe your plan for your process design. 
-Developing a variable naming convention that is shared by all teams so that the BODR will work as a comprehensive document.
+Describe your plan for your process design. Use the [[Go-Bys]] to that the BODR will work as a comprehensive document.
 * Description and design criteria for each treatment process
 * Mass and volumetric flow rates
 * Energy and chemical requirements
