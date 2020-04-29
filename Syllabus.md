@@ -32,6 +32,6 @@
 | 04/28 |Tu |   | |[BODR (draft)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
 | 04/30 |Th |  2nd case study (Peter von Bucher) | ||
 | 05/05 |Tu |   | |[BODR (draft)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
-| 05/07 |Th |   | ||
+| 05/07 |Th |  T&M bring your questions! | ||
 | 05/12 |Tu |   | |[optional draft review]() |
 | 05/18 |Mo |  [Final Project Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#final-presentation) (9 am) | |[BODR (final)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-plant) |
