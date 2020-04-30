@@ -30,7 +30,7 @@
 | 04/21 |Tu |  Preliminary Presentations | |[Preliminary Presentations](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#preliminary-presentation) |
 | 04/23 |Th |  [Houston Water Plant (Peter von Bucher)](https://vod.video.cornell.edu/media/CEE+4590+Water+Treatment+Capstone+%282020SP%29/1_xy43o916) | ||
 | 04/28 |Tu |   | |[BODR (draft)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
-| 04/30 |Th |  2nd case study (Peter von Bucher) | ||
+| 04/30 |Th |  [2nd case study (Peter von Bucher)](https://vod.video.cornell.edu/media/CEE+4590+Water+Treatment+Capstone+%282020SP%29/1_70bniffh?st=221) | ||
 | 05/05 |Tu |   | |[BODR (draft)](https://github.com/monroews/CEE4590/wiki/Capstone-Design-Project#basis-of-design-report-bodr-each-process) |
 | 05/07 |Th |  T&M bring your questions! | ||
 | 05/12 |Tu |   | |[optional draft review]() |
