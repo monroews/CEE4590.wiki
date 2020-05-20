@@ -16,6 +16,7 @@
 * [[Learning Outcomes]]
 
 ## [[Resources]]
+* [High performing teams](https://github.com/monroews/CEE4530/wiki/High-performing-teams)
 * [[Resource Matrix]]
 * [AguaClara Textbook](https://aguaclara.github.io/Textbook/)
 * [[Engineering Justice]]
